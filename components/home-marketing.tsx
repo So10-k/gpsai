@@ -109,7 +109,7 @@ export function HomeMarketing() {
             className="min-w-[200px]"
             onClick={() => router.push("/login")}
           >
-            Staff sign in
+            Login with Google
           </MetalButton>
           <LiquidOutlineLink />
         </div>
