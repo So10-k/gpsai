@@ -1,0 +1,15 @@
+export const COL = {
+  users: "users",
+  schools: "schools",
+  districts: "districts",
+  classes: "classes",
+  spaces: "spaces",
+  conversations: "conversations",
+  lessons: "lessons",
+  assessments: "assessments",
+  safetyAlerts: "safety_alerts",
+  auditLogs: "audit_logs",
+  gpsChatConversations: "gps_chat_conversations",
+  gpsChatFlags: "gps_chat_flags",
+  gpsChatRestrictions: "gps_chat_restrictions",
+} as const;
